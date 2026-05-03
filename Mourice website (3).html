@@ -1,0 +1,671 @@
+# Update the HTML file with Mourice's actual contact details
+# WhatsApp: 0715783311 (Kenya format: +254715783311)
+# Email: mouricemuinde@gmail.com
+# Expand service areas beyond Nairobi
+
+html_content = '''<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mourice Muinde | The Clinical Caregiver – Professional Home Nursing in Kenya</title>
+    <meta name="description" content="Professional home-based caregiving by Mourice Muinde, BSc Nursing graduate. Serving Nairobi, Kiambu, Machakos & beyond. Post-surgical recovery, chronic care, medication management & ADL support.">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --medical-blue: #1a5276;
+            --medical-blue-light: #2980b9;
+            --teal: #1abc9c;
+            --teal-dark: #16a085;
+            --crisp-white: #ffffff;
+            --off-white: #f8f9fa;
+            --light-gray: #ecf0f1;
+            --text-dark: #2c3e50;
+            --text-medium: #5d6d7e;
+            --text-light: #95a5a6;
+            --shadow-soft: 0 4px 20px rgba(26, 82, 118, 0.08);
+            --shadow-medium: 0 8px 30px rgba(26, 82, 118, 0.12);
+            --shadow-strong: 0 12px 40px rgba(26, 82, 118, 0.18);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Roboto', sans-serif; color: var(--text-dark); line-height: 1.6; background-color: var(--off-white); overflow-x: hidden; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Montserrat', sans-serif; font-weight: 700; line-height: 1.2; }
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; height: auto; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+        /* Navigation */
+        .navbar { position: fixed; top: 0; left: 0; right: 0; background: rgba(255, 255, 255, 0.98); backdrop-filter: blur(10px); box-shadow: var(--shadow-soft); z-index: 1000; padding: 15px 0; transition: all 0.3s ease; }
+        .navbar .container { display: flex; justify-content: space-between; align-items: center; }
+        .logo { display: flex; align-items: center; gap: 12px; }
+        .logo-icon { width: 45px; height: 45px; background: linear-gradient(135deg, var(--medical-blue), var(--teal)); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 20px; }
+        .logo-text { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.3rem; color: var(--medical-blue); line-height: 1.1; }
+        .logo-text span { display: block; font-size: 0.7rem; font-weight: 500; color: var(--teal); letter-spacing: 2px; text-transform: uppercase; }
+        .nav-links { display: flex; gap: 30px; align-items: center; list-style: none; }
+        .nav-links a { font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 0.9rem; color: var(--text-dark); transition: color 0.3s ease; position: relative; }
+        .nav-links a::after { content: ''; position: absolute; bottom: -5px; left: 0; width: 0; height: 2px; background: var(--teal); transition: width 0.3s ease; }
+        .nav-links a:hover { color: var(--medical-blue); }
+        .nav-links a:hover::after { width: 100%; }
+        .nav-cta { background: linear-gradient(135deg, var(--medical-blue), var(--medical-blue-light)); color: white !important; padding: 10px 24px; border-radius: 50px; font-size: 0.85rem !important; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(26, 82, 118, 0.3); }
+        .nav-cta::after { display: none !important; }
+        .nav-cta:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(26, 82, 118, 0.4); }
+        .mobile-menu-btn { display: none; background: none; border: none; font-size: 1.5rem; color: var(--medical-blue); cursor: pointer; }
+
+        /* Hero Section */
+        .hero { min-height: 100vh; display: flex; align-items: center; background: linear-gradient(135deg, #f0f7ff 0%, #e8f6f3 50%, #f0f7ff 100%); position: relative; overflow: hidden; padding-top: 80px; }
+        .hero::before { content: ''; position: absolute; top: -50%; right: -20%; width: 800px; height: 800px; background: radial-gradient(circle, rgba(26, 188, 156, 0.08) 0%, transparent 70%); border-radius: 50%; }
+        .hero::after { content: ''; position: absolute; bottom: -30%; left: -10%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(26, 82, 118, 0.06) 0%, transparent 70%); border-radius: 50%; }
+        .hero .container { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; position: relative; z-index: 1; }
+        .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(26, 188, 156, 0.1); color: var(--teal-dark); padding: 8px 20px; border-radius: 50px; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 0.85rem; margin-bottom: 24px; border: 1px solid rgba(26, 188, 156, 0.2); }
+        .hero-badge i { font-size: 0.9rem; }
+        .hero h1 { font-size: 3.2rem; color: var(--medical-blue); margin-bottom: 20px; line-height: 1.15; }
+        .hero h1 .highlight { color: var(--teal); position: relative; }
+        .hero-subtitle { font-size: 1.15rem; color: var(--text-medium); margin-bottom: 40px; max-width: 500px; line-height: 1.7; }
+        .hero-ctas { display: flex; gap: 16px; flex-wrap: wrap; }
+        .btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 32px; border-radius: 50px; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.95rem; transition: all 0.3s ease; cursor: pointer; border: none; }
+        .btn-primary { background: linear-gradient(135deg, var(--medical-blue), var(--medical-blue-light)); color: white; box-shadow: 0 6px 20px rgba(26, 82, 118, 0.3); }
+        .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(26, 82, 118, 0.4); }
+        .btn-secondary { background: white; color: var(--medical-blue); border: 2px solid var(--medical-blue); }
+        .btn-secondary:hover { background: var(--medical-blue); color: white; transform: translateY(-3px); }
+        .hero-image { position: relative; }
+        .hero-image-wrapper { position: relative; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-strong); }
+        .hero-image-wrapper img { width: 100%; height: 500px; object-fit: cover; object-position: center top; display: block; }
+        .hero-stats { position: absolute; bottom: -30px; left: -30px; background: white; padding: 24px 30px; border-radius: 16px; box-shadow: var(--shadow-medium); display: flex; gap: 30px; }
+        .stat-item { text-align: center; }
+        .stat-number { font-family: 'Montserrat', sans-serif; font-size: 1.8rem; font-weight: 800; color: var(--medical-blue); display: block; }
+        .stat-label { font-size: 0.8rem; color: var(--text-light); font-weight: 500; }
+        .hero-trust-badge { position: absolute; top: 30px; right: -20px; background: white; padding: 16px 20px; border-radius: 12px; box-shadow: var(--shadow-medium); display: flex; align-items: center; gap: 12px; max-width: 220px; }
+        .trust-icon { width: 40px; height: 40px; background: linear-gradient(135deg, var(--teal), var(--teal-dark)); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 18px; flex-shrink: 0; }
+        .trust-text { font-size: 0.8rem; color: var(--text-medium); font-weight: 500; line-height: 1.4; }
+
+        /* Section Styling */
+        .section { padding: 100px 0; }
+        .section-header { text-align: center; max-width: 700px; margin: 0 auto 60px; }
+        .section-tag { display: inline-block; background: rgba(26, 188, 156, 0.1); color: var(--teal-dark); padding: 6px 18px; border-radius: 50px; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 16px; }
+        .section-header h2 { font-size: 2.4rem; color: var(--medical-blue); margin-bottom: 16px; }
+        .section-header p { color: var(--text-medium); font-size: 1.05rem; }
+
+        /* About Section */
+        .about { background: white; }
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+        .about-image { position: relative; }
+        .about-image-wrapper { border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-strong); }
+        .about-image-wrapper img { width: 100%; height: 450px; object-fit: cover; object-position: center top; display: block; }
+        .about-credentials { position: absolute; bottom: -25px; right: -25px; background: linear-gradient(135deg, var(--medical-blue), var(--medical-blue-light)); color: white; padding: 24px 28px; border-radius: 16px; box-shadow: var(--shadow-medium); }
+        .about-credentials h4 { font-size: 0.9rem; margin-bottom: 8px; opacity: 0.9; }
+        .about-credentials p { font-size: 0.8rem; opacity: 0.8; line-height: 1.5; }
+        .about-content h3 { font-size: 1.8rem; color: var(--medical-blue); margin-bottom: 20px; }
+        .about-content p { color: var(--text-medium); margin-bottom: 16px; line-height: 1.8; }
+        .about-highlights { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 30px; }
+        .highlight-item { display: flex; align-items: flex-start; gap: 12px; }
+        .highlight-icon { width: 36px; height: 36px; background: rgba(26, 188, 156, 0.1); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: var(--teal); font-size: 14px; flex-shrink: 0; }
+        .highlight-text { font-size: 0.9rem; color: var(--text-dark); font-weight: 500; }
+
+        /* Services Section */
+        .services { background: linear-gradient(180deg, var(--off-white) 0%, white 100%); }
+        .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+        .service-card { background: white; border-radius: 20px; padding: 36px 28px; box-shadow: var(--shadow-soft); transition: all 0.4s ease; border: 1px solid rgba(0,0,0,0.03); position: relative; overflow: hidden; }
+        .service-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--medical-blue), var(--teal)); transform: scaleX(0); transition: transform 0.4s ease; }
+        .service-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-strong); }
+        .service-card:hover::before { transform: scaleX(1); }
+        .service-icon { width: 60px; height: 60px; background: linear-gradient(135deg, var(--medical-blue), var(--medical-blue-light)); border-radius: 16px; display: flex; align-items: center; justify-content: center; color: white; font-size: 24px; margin-bottom: 24px; transition: all 0.3s ease; }
+        .service-card:hover .service-icon { background: linear-gradient(135deg, var(--teal), var(--teal-dark)); transform: scale(1.1); }
+        .service-card h3 { font-size: 1.15rem; color: var(--medical-blue); margin-bottom: 12px; }
+        .service-card p { font-size: 0.9rem; color: var(--text-medium); line-height: 1.7; }
+        .service-features { margin-top: 16px; list-style: none; }
+        .service-features li { font-size: 0.85rem; color: var(--text-medium); padding: 4px 0; display: flex; align-items: center; gap: 8px; }
+        .service-features li i { color: var(--teal); font-size: 0.7rem; }
+
+        /* Standards Section */
+        .standards { background: linear-gradient(135deg, var(--medical-blue) 0%, #154360 100%); color: white; position: relative; overflow: hidden; }
+        .standards::before { content: ''; position: absolute; top: 0; right: 0; width: 400px; height: 400px; background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%); border-radius: 50%; }
+        .standards .section-header h2, .standards .section-header p { color: white; }
+        .standards .section-tag { background: rgba(255,255,255,0.1); color: var(--teal); }
+        .comparison-table { background: rgba(255,255,255,0.05); border-radius: 20px; overflow: hidden; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); }
+        .comparison-header { display: grid; grid-template-columns: 2fr 1fr 1fr; background: rgba(255,255,255,0.1); padding: 20px 30px; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.9rem; }
+        .comparison-row { display: grid; grid-template-columns: 2fr 1fr 1fr; padding: 18px 30px; border-bottom: 1px solid rgba(255,255,255,0.05); align-items: center; transition: background 0.3s ease; }
+        .comparison-row:hover { background: rgba(255,255,255,0.03); }
+        .comparison-row:last-child { border-bottom: none; }
+        .comparison-feature { font-weight: 500; display: flex; align-items: center; gap: 10px; }
+        .comparison-feature i { color: var(--teal); font-size: 0.9rem; }
+        .comparison-cell { text-align: center; font-size: 0.9rem; }
+        .check { color: var(--teal); font-size: 1.2rem; }
+        .cross { color: rgba(255,255,255,0.3); font-size: 1.2rem; }
+        .premium-tag { display: inline-block; background: var(--teal); color: white; padding: 4px 12px; border-radius: 50px; font-size: 0.75rem; font-weight: 700; margin-top: 8px; }
+
+        /* Skills Section */
+        .skills { background: white; }
+        .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+        .skill-card { text-align: center; padding: 40px 30px; border-radius: 20px; background: var(--off-white); transition: all 0.4s ease; border: 1px solid transparent; }
+        .skill-card:hover { background: white; border-color: rgba(26, 188, 156, 0.2); box-shadow: var(--shadow-medium); transform: translateY(-5px); }
+        .skill-icon { width: 80px; height: 80px; background: linear-gradient(135deg, var(--medical-blue), var(--teal)); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px; color: white; font-size: 32px; box-shadow: 0 8px 25px rgba(26, 82, 118, 0.2); }
+        .skill-card h3 { font-size: 1.2rem; color: var(--medical-blue); margin-bottom: 12px; }
+        .skill-card p { color: var(--text-medium); font-size: 0.9rem; line-height: 1.7; }
+
+        /* Contact Section */
+        .contact { background: linear-gradient(180deg, white 0%, var(--off-white) 100%); }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+        .contact-info h3 { font-size: 1.8rem; color: var(--medical-blue); margin-bottom: 20px; }
+        .contact-info > p { color: var(--text-medium); margin-bottom: 30px; line-height: 1.7; }
+        .contact-methods { display: flex; flex-direction: column; gap: 20px; margin-bottom: 30px; }
+        .contact-method { display: flex; align-items: center; gap: 16px; padding: 20px; background: white; border-radius: 16px; box-shadow: var(--shadow-soft); transition: all 0.3s ease; }
+        .contact-method:hover { box-shadow: var(--shadow-medium); transform: translateX(5px); }
+        .contact-method-icon { width: 50px; height: 50px; background: linear-gradient(135deg, var(--medical-blue), var(--teal)); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 20px; flex-shrink: 0; }
+        .contact-method-text h4 { font-size: 1rem; color: var(--medical-blue); margin-bottom: 4px; }
+        .contact-method-text p { font-size: 0.9rem; color: var(--text-medium); }
+        .service-areas { background: white; padding: 24px; border-radius: 16px; box-shadow: var(--shadow-soft); }
+        .service-areas h4 { font-size: 1rem; color: var(--medical-blue); margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+        .area-tags { display: flex; flex-wrap: wrap; gap: 10px; }
+        .area-tag { background: rgba(26, 82, 118, 0.05); color: var(--medical-blue); padding: 8px 16px; border-radius: 50px; font-size: 0.85rem; font-weight: 600; border: 1px solid rgba(26, 82, 118, 0.1); transition: all 0.3s ease; }
+        .area-tag:hover { background: var(--medical-blue); color: white; }
+        .contact-form-wrapper { background: white; padding: 40px; border-radius: 20px; box-shadow: var(--shadow-medium); }
+        .contact-form-wrapper h3 { font-size: 1.4rem; color: var(--medical-blue); margin-bottom: 8px; }
+        .contact-form-wrapper > p { color: var(--text-medium); font-size: 0.9rem; margin-bottom: 28px; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 0.85rem; color: var(--text-dark); margin-bottom: 8px; }
+        .form-group input, .form-group textarea, .form-group select { width: 100%; padding: 14px 18px; border: 2px solid var(--light-gray); border-radius: 12px; font-family: 'Roboto', sans-serif; font-size: 0.95rem; color: var(--text-dark); transition: all 0.3s ease; background: var(--off-white); }
+        .form-group input:focus, .form-group textarea:focus, .form-group select:focus { outline: none; border-color: var(--teal); background: white; box-shadow: 0 0 0 4px rgba(26, 188, 156, 0.1); }
+        .form-group textarea { resize: vertical; min-height: 120px; }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .whatsapp-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 100%; padding: 16px; background: linear-gradient(135deg, #25D366, #128C7E); color: white; border: none; border-radius: 12px; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1rem; cursor: pointer; transition: all 0.3s ease; margin-top: 10px; }
+        .whatsapp-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(37, 211, 102, 0.3); }
+        .whatsapp-btn i { font-size: 1.3rem; }
+
+        /* Footer */
+        .footer { background: var(--medical-blue); color: white; padding: 60px 0 30px; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+        .footer-brand .logo-text { color: white; margin-bottom: 16px; }
+        .footer-brand p { color: rgba(255,255,255,0.7); font-size: 0.9rem; line-height: 1.7; }
+        .footer-column h4 { font-size: 1rem; margin-bottom: 20px; color: white; }
+        .footer-column ul { list-style: none; }
+        .footer-column ul li { margin-bottom: 10px; }
+        .footer-column ul li a { color: rgba(255,255,255,0.7); font-size: 0.9rem; transition: color 0.3s ease; }
+        .footer-column ul li a:hover { color: var(--teal); }
+        .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 30px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+        .footer-bottom p { color: rgba(255,255,255,0.5); font-size: 0.85rem; }
+        .footer-social { display: flex; gap: 16px; }
+        .footer-social a { width: 40px; height: 40px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; transition: all 0.3s ease; }
+        .footer-social a:hover { background: var(--teal); transform: translateY(-3px); }
+
+        /* Floating WhatsApp Button */
+        .floating-whatsapp { position: fixed; bottom: 30px; right: 30px; width: 60px; height: 60px; background: linear-gradient(135deg, #25D366, #128C7E); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 28px; box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4); z-index: 999; transition: all 0.3s ease; animation: pulse 2s infinite; }
+        .floating-whatsapp:hover { transform: scale(1.1); box-shadow: 0 8px 30px rgba(37, 211, 102, 0.5); }
+        @keyframes pulse { 0%, 100% { box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4); } 50% { box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6); } }
+
+        /* CV Section */
+        .cv-section { background: linear-gradient(135deg, var(--off-white), #e8f6f3); padding: 60px 0; text-align: center; }
+        .cv-card { background: white; max-width: 600px; margin: 0 auto; padding: 40px; border-radius: 20px; box-shadow: var(--shadow-medium); }
+        .cv-card i { font-size: 3rem; color: var(--medical-blue); margin-bottom: 20px; }
+        .cv-card h3 { font-size: 1.5rem; color: var(--medical-blue); margin-bottom: 12px; }
+        .cv-card p { color: var(--text-medium); margin-bottom: 24px; }
+
+        /* Mobile Responsive */
+        @media (max-width: 1024px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 768px) {
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: white; flex-direction: column; padding: 20px; box-shadow: var(--shadow-medium); gap: 16px; }
+            .nav-links.active { display: flex; }
+            .mobile-menu-btn { display: block; }
+            .hero .container { grid-template-columns: 1fr; text-align: center; }
+            .hero h1 { font-size: 2.2rem; }
+            .hero-subtitle { margin: 0 auto 40px; }
+            .hero-ctas { justify-content: center; }
+            .hero-stats { position: relative; bottom: auto; left: auto; margin-top: 30px; justify-content: center; }
+            .hero-trust-badge { display: none; }
+            .about-grid, .contact-grid { grid-template-columns: 1fr; }
+            .services-grid { grid-template-columns: 1fr; }
+            .skills-grid { grid-template-columns: 1fr; }
+            .comparison-header, .comparison-row { grid-template-columns: 2fr 1fr 1fr; font-size: 0.8rem; padding: 14px 16px; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+            .form-row { grid-template-columns: 1fr; }
+            .section { padding: 60px 0; }
+            .section-header h2 { font-size: 1.8rem; }
+        }
+        @media (max-width: 480px) {
+            .hero h1 { font-size: 1.8rem; }
+            .btn { padding: 14px 24px; font-size: 0.85rem; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .about-highlights { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <div class="logo-icon"><i class="fas fa-heartbeat"></i></div>
+                <div class="logo-text">Mourice Muinde<span>The Clinical Caregiver</span></div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#standards">Standards</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact" class="nav-cta">Book Consultation</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge"><i class="fas fa-shield-alt"></i> BSc Nursing Graduate | Clinical Internship Completed</div>
+                <h1>Compassionate Care Driven by <span class="highlight">Clinical Excellence</span></h1>
+                <p class="hero-subtitle">Professional home-based caregiving backed by a Bachelor of Science in Nursing. Expert support for your loved ones across Kenya — where hospital-grade expertise meets the comfort of home.</p>
+                <div class="hero-ctas">
+                    <a href="#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book a Consultation</a>
+                    <a href="#services" class="btn btn-secondary"><i class="fas fa-list-ul"></i> View My Services</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <img src="https://i.imgur.com/oXfVNl3.jpeg" alt="Mourice Muinde - BSc Nursing Graduate in clinical scrubs with stethoscope">
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item"><span class="stat-number">4+</span><span class="stat-label">Years Training</span></div>
+                    <div class="stat-item"><span class="stat-number">BSc</span><span class="stat-label">Nursing Degree</span></div>
+                    <div class="stat-item"><span class="stat-number">100%</span><span class="stat-label">Client Focus</span></div>
+                </div>
+                <div class="hero-trust-badge">
+                    <div class="trust-icon"><i class="fas fa-user-md"></i></div>
+                    <div class="trust-text">NCK Licensure Preparation in Progress — Committed to Regulatory Excellence</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">The Degree Advantage</span>
+                <h2>Why Clinical Education Matters in Home Care</h2>
+                <p>Not all caregivers are created equal. Discover what a university-educated nurse brings to your home.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-image-wrapper">
+                        <img src="https://i.imgur.com/fMJPLEb.jpeg" alt="Mourice Muinde - Professional BSc Nursing Graduate">
+                    </div>
+                    <div class="about-credentials">
+                        <h4><i class="fas fa-graduation-cap"></i> Education</h4>
+                        <p>Bachelor of Science in Nursing<br>Full Medical Internship Completed<br>NCK Licensure — In Progress</p>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h3>Bridging Hospital Expertise & Home Comfort</h3>
+                    <p>I am Mourice Muinde, a Bachelor of Science in Nursing graduate who has completed a comprehensive medical internship across clinical rotations. My care is not just compassionate — it is <strong>clinically informed</strong> by pathophysiology, pharmacology, and evidence-based nursing practice.</p>
+                    <p>While I prepare for my Nursing Council of Kenya (NCK) professional licensure examination, I am channeling my hospital training into private home-based caregiving. I don't just assist — I <strong>assess, monitor, and anticipate</strong>. I recognize "red flag" symptoms before they become emergencies because I have been trained to think like a clinician, not just a helper.</p>
+                    <p>My transition from internship to private practice is built on one principle: <strong>your loved one deserves care that meets hospital standards, delivered in the dignity of their own home.</strong></p>
+                    <div class="about-highlights">
+                        <div class="highlight-item"><div class="highlight-icon"><i class="fas fa-brain"></i></div><div class="highlight-text">Pathophysiology-Based Assessment</div></div>
+                        <div class="highlight-item"><div class="highlight-icon"><i class="fas fa-pills"></i></div><div class="highlight-text">Pharmacology & Drug Interaction Knowledge</div></div>
+                        <div class="highlight-item"><div class="highlight-icon"><i class="fas fa-exclamation-triangle"></i></div><div class="highlight-text">Early Warning Sign Recognition</div></div>
+                        <div class="highlight-item"><div class="highlight-icon"><i class="fas fa-hospital"></i></div><div class="highlight-text">Hospital Internship Experience</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Service Packages</span>
+                <h2>Four Pillars of Clinical Home Care</h2>
+                <p>Comprehensive, nurse-led care packages designed for recovery, management, and dignified daily living.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-procedures"></i></div>
+                    <h3>Post-Surgical Recovery</h3>
+                    <p>Hospital discharge is just the beginning. I provide structured recovery support that bridges the gap between acute care and full independence.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> Surgical wound monitoring & dressing</li>
+                        <li><i class="fas fa-check-circle"></i> Infection surveillance & prevention</li>
+                        <li><i class="fas fa-check-circle"></i> Pain assessment & management</li>
+                        <li><i class="fas fa-check-circle"></i> Mobility & rehabilitation support</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-heartbeat"></i></div>
+                    <h3>Chronic Condition Management</h3>
+                    <p>Long-term illnesses require long-term vigilance. I bring systematic monitoring and geriatric expertise to chronic care at home.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> Blood pressure & glucose surveillance</li>
+                        <li><i class="fas fa-check-circle"></i> Geriatric assessment & support</li>
+                        <li><i class="fas fa-check-circle"></i> Disease progression monitoring</li>
+                        <li><i class="fas fa-check-circle"></i> Family education & care training</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-prescription-bottle-alt"></i></div>
+                    <h3>Medication Management</h3>
+                    <p>Complex prescriptions demand clinical knowledge. I ensure strict adherence while protecting against dangerous drug interactions.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> Prescription adherence monitoring</li>
+                        <li><i class="fas fa-check-circle"></i> Drug interaction screening</li>
+                        <li><i class="fas fa-check-circle"></i> Side effect recognition & reporting</li>
+                        <li><i class="fas fa-check-circle"></i> Medication schedule optimization</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-hands-helping"></i></div>
+                    <h3>Holistic ADL Support</h3>
+                    <p>Dignified assistance with daily living that preserves independence, mobility, and emotional wellbeing through genuine companionship.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> Bathing, dressing & grooming</li>
+                        <li><i class="fas fa-check-circle"></i> Safe mobility & transfer assistance</li>
+                        <li><i class="fas fa-check-circle"></i> Meal preparation & feeding support</li>
+                        <li><i class="fas fa-check-circle"></i> Companionship & mental stimulation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Standards Section -->
+    <section class="section standards" id="standards">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Professional Standards</span>
+                <h2>The Nurse-Educated Advantage</h2>
+                <p>See the measurable difference that a BSc Nursing education makes compared to standard caregiving services.</p>
+            </div>
+            <div class="comparison-table">
+                <div class="comparison-header">
+                    <div>Care Capability</div>
+                    <div style="text-align:center">Standard Caregiver</div>
+                    <div style="text-align:center">Nurse-Educated Care <span class="premium-tag">PREMIUM</span></div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature"><i class="fas fa-stethoscope"></i> Stethoscope Assessment & Auscultation</div>
+                    <div class="comparison-cell"><i class="fas fa-times cross"></i></div>
+                    <div class="comparison-cell"><i class="fas fa-check check"></i></div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature"><i class="fas fa-heartbeat"></i> Vital Signs Interpretation (Not Just Recording)</div>
+                    <div class="comparison-cell"><i class="fas fa-times cross"></i></div>
+                    <div class="comparison-cell"><i class="fas fa-check check"></i></div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature"><i class="fas fa-band-aid"></i> Sterile Wound Care & Dressing Technique</div>
+                    <div class="comparison-cell"><i class="fas fa-times cross"></i></div>
+                    <div class="comparison-cell"><i class="fas fa-check check"></i></div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature"><i class="fas fa-pills"></i> Drug Interaction & Contraindication Knowledge</div>
+                    <div class="comparison-cell"><i class="fas fa-times cross"></i></div>
+                    <div class="comparison-cell"><i class="fas fa-check check"></i></div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature"><i class="fas fa-exclamation-triangle"></i> Red Flag Symptom Recognition</div>
+                    <div class="comparison-cell"><i class="fas fa-minus cross"></i> Basic</div>
+                    <div class="comparison-cell"><i class="fas fa-check check"></i> Clinical-Level</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature"><i class="fas fa-clipboard-list"></i> Care Plan Documentation</div>
+                    <div class="comparison-cell"><i class="fas fa-minus cross"></i> Informal</div>
+                    <div class="comparison-cell"><i class="fas fa-check check"></i> Structured & Clinical</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature"><i class="fas fa-graduation-cap"></i> Pathophysiology Understanding</div>
+                    <div class="comparison-cell"><i class="fas fa-times cross"></i></div>
+                    <div class="comparison-cell"><i class="fas fa-check check"></i> University-Level</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature"><i class="fas fa-phone-alt"></i> Physician Communication & Handover</div>
+                    <div class="comparison-cell"><i class="fas fa-minus cross"></i> Limited</div>
+                    <div class="comparison-cell"><i class="fas fa-check check"></i> Professional Standard</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clinical Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Clinical Competencies</span>
+                <h2>Verified Clinical Skills</h2>
+                <p>Hard skills honed through university education and hospital internship — not just training workshops.</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-stethoscope"></i></div>
+                    <h3>Stethoscope Use & Auscultation</h3>
+                    <p>Trained in cardiac, respiratory, and abdominal auscultation to detect early pathological changes before they become critical.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-heartbeat"></i></div>
+                    <h3>Vital Signs Monitoring</h3>
+                    <p>Accurate measurement and clinical interpretation of BP, pulse, temperature, SpO2, and respiratory rate with trend analysis.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-band-aid"></i></div>
+                    <h3>Wound Care & Dressing</h3>
+                    <p>Sterile technique for surgical wound care, pressure injury management, and infection prevention protocols.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-syringe"></i></div>
+                    <h3>Medication Administration</h3>
+                    <p>Safe administration via oral, topical, and injection routes with full knowledge of dosing, timing, and adverse effects.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-ambulance"></i></div>
+                    <h3>Emergency Response</h3>
+                    <p>Basic Life Support (BLS) training with rapid assessment and stabilization skills for home-based emergencies.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-clipboard-check"></i></div>
+                    <h3>Clinical Documentation</h3>
+                    <p>Systematic charting of patient status, interventions, and outcomes to ensure continuity and accountability.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV Download Section -->
+    <section class="cv-section">
+        <div class="container">
+            <div class="cv-card">
+                <i class="fas fa-file-medical-alt"></i>
+                <h3>Professional Credentials & CV</h3>
+                <p>Download my full professional CV to review my academic qualifications, clinical rotations, certifications, and internship experience in detail.</p>
+                <a href="#" class="btn btn-primary" onclick="alert('CV download will be available once finalized. Please contact me directly for credentials in the meantime.')"><i class="fas fa-download"></i> Download Professional CV</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2>Start With a Consultation</h2>
+                <p>Every care relationship begins with understanding. Let's discuss your loved one's needs and how clinical caregiving can make the difference.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Let's Discuss Your Care Needs</h3>
+                    <p>I provide professional, nurse-led home care across Kenya. Based in Nairobi Eastlands, I am available for assignments throughout Nairobi County, Kiambu, Machakos, and surrounding regions. For locations beyond my immediate area, arrangements can be discussed.</p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-method-icon"><i class="fab fa-whatsapp"></i></div>
+                            <div class="contact-method-text"><h4>WhatsApp (Preferred)</h4><p>0715 783 311 — Fastest response</p></div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-method-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="contact-method-text"><h4>Phone Call</h4><p>0715 783 311 — Available for consultations</p></div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-method-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-method-text"><h4>Email</h4><p>mouricemuinde@gmail.com — For care plans & referrals</p></div>
+                        </div>
+                    </div>
+                    <div class="service-areas">
+                        <h4><i class="fas fa-map-marker-alt"></i> Primary Service Areas</h4>
+                        <div class="area-tags">
+                            <span class="area-tag">Kayole</span>
+                            <span class="area-tag">Saika</span>
+                            <span class="area-tag">Donholm</span>
+                            <span class="area-tag">Umoja</span>
+                            <span class="area-tag">Buruburu</span>
+                            <span class="area-tag">Pipeline</span>
+                            <span class="area-tag">Embakasi</span>
+                            <span class="area-tag">Eastleigh</span>
+                            <span class="area-tag">Kariobangi</span>
+                            <span class="area-tag">Dandora</span>
+                            <span class="area-tag">Njiru</span>
+                            <span class="area-tag">Ruai</span>
+                            <span class="area-tag">Kiambu</span>
+                            <span class="area-tag">Machakos</span>
+                            <span class="area-tag">Thika</span>
+                            <span class="area-tag">Nairobi CBD</span>
+                        </div>
+                        <p style="margin-top: 12px; font-size: 0.85rem; color: var(--text-medium);"><i class="fas fa-info-circle" style="color: var(--teal);"></i> <strong>Other locations:</strong> Services can be arranged for other parts of Kenya. Please inquire for availability and travel arrangements.</p>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <h3>Request a Care Consultation</h3>
+                    <p>Fill in your details and I will respond within 24 hours.</p>
+                    <form id="careForm" onsubmit="handleFormSubmit(event)">
+                        <div class="form-row">
+                            <div class="form-group"><label for="name">Your Name</label><input type="text" id="name" name="name" placeholder="e.g. John Kamau" required></div>
+                            <div class="form-group"><label for="phone">Phone Number</label><input type="tel" id="phone" name="phone" placeholder="e.g. 0712 345 678" required></div>
+                        </div>
+                        <div class="form-group"><label for="email">Email Address</label><input type="email" id="email" name="email" placeholder="e.g. john@example.com"></div>
+                        <div class="form-group">
+                            <label for="service">Type of Care Needed</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service...</option>
+                                <option value="post-surgical">Post-Surgical Recovery</option>
+                                <option value="chronic">Chronic Condition Management</option>
+                                <option value="medication">Medication Management</option>
+                                <option value="adl">Holistic ADL Support</option>
+                                <option value="other">Other / Not Sure Yet</option>
+                            </select>
+                        </div>
+                        <div class="form-group"><label for="location">Location / Town / Estate</label><input type="text" id="location" name="location" placeholder="e.g. Kayole, Kiambu, Machakos, Thika..." required></div>
+                        <div class="form-group"><label for="message">Tell Me About Your Needs</label><textarea id="message" name="message" placeholder="Briefly describe the patient's condition, care requirements, preferred schedule, and location..."></textarea></div>
+                        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;"><i class="fas fa-paper-plane"></i> Send Consultation Request</button>
+                    </form>
+                    <a href="https://wa.me/254715783311?text=Hello%20Mourice,%20I%20would%20like%20to%20inquire%20about%20your%20home%20care%20services." target="_blank" class="whatsapp-btn"><i class="fab fa-whatsapp"></i> Or Chat on WhatsApp Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo-text" style="color:white; margin-bottom:16px;">Mourice Muinde<span style="color:var(--teal);">The Clinical Caregiver</span></div>
+                    <p>Bridging the gap between hospital expertise and home comfort. Professional, nurse-educated caregiving for families across Kenya.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Me</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#standards">Professional Standards</a></li>
+                        <li><a href="#skills">Clinical Skills</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Post-Surgical Care</a></li>
+                        <li><a href="#services">Chronic Care</a></li>
+                        <li><a href="#services">Medication Management</a></li>
+                        <li><a href="#services">ADL Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="https://wa.me/254715783311">WhatsApp: 0715 783 311</a></li>
+                        <li><a href="tel:+254715783311">Call: 0715 783 311</a></li>
+                        <li><a href="mailto:mouricemuinde@gmail.com">mouricemuinde@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p> 2026 Mourice Muinde — The Clinical Caregiver. Preparing for NCK Licensure.</p>
+                <div class="footer-social">
+                    <a href="https://wa.me/254715783311" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/254715783311?text=Hello%20Mourice,%20I%20would%20like%20to%20inquire%20about%20your%20home%20care%20services." target="_blank" class="floating-whatsapp" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            const icon = mobileMenuBtn.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+        });
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                const icon = mobileMenuBtn.querySelector('i');
+                icon.classList.add('fa-bars');
+                icon.classList.remove('fa-times');
+            });
+        });
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) { navbar.style.boxShadow = '0 4px 20px rgba(26, 82, 118, 0.12)'; }
+            else { navbar.style.boxShadow = '0 4px 20px rgba(26, 82, 118, 0.08)'; }
+        });
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const formData = new FormData(e.target);
+            const data = Object.fromEntries(formData);
+            const message = `Hello Mourice, I would like to request a care consultation.%0A%0A*Name:* ${data.name}%0A*Phone:* ${data.phone}%0A*Email:* ${data.email || 'Not provided'}%0A*Service:* ${data.service}%0A*Location:* ${data.location}%0A*Message:* ${data.message || 'No additional details'}`;
+            window.open(`https://wa.me/254715783311?text=${message}`, '_blank');
+            alert('Thank you for your request! Opening WhatsApp to complete your consultation booking.');
+            e.target.reset();
+        }
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); } });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        document.querySelectorAll('.service-card, .skill-card, .about-highlights, .comparison-row').forEach(el => {
+            el.classList.add('fade-in');
+            observer.observe(el);
+        });
+    </script>
+
+</body>
+</html>'''
+
+# Save to output directory
+output_path = '/mnt/agents/output/mourice_muinde_clinical_caregiver.html'
+with open(output_path, 'w', encoding='utf-8') as f:
+    f.write(html_content)
+
+print(f"✅ Website updated successfully!")
+print(f"📄 File size: {len(html_content):,} characters")
+print(f"\n📞 Contact details updated:")
+print(f"   • WhatsApp/Phone: +254 715 783 311")
+print(f"   • Email: mouricemuinde@gmail.com")
+print(f"\n🌍 Service areas expanded:")
+print(f"   • Primary: Nairobi Eastlands (Kayole, Saika, Donholm, etc.)")
+print(f"   • Extended: Kiambu, Machakos, Thika, Nairobi CBD")
+print(f"   • Note added: Services available across Kenya with arrangements")
